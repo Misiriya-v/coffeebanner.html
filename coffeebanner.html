@@ -1,0 +1,170 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffe6eb, #fff);
+}
+
+header {
+  background-color: #3c0d0d;
+  padding: 1rem 5%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 25px;
+  margin-right: 8px;
+}
+
+.logo span {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3c0d0d;
+  color: white;
+  padding: 3rem 5%;
+  border-radius: 10px;
+  margin: 2rem auto;
+  max-width: 1100px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.tagline {
+  color: orange;
+  font-style: italic;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.order {
+  background-color: orange;
+  color: white;
+}
+
+.order:hover {
+  background-color: darkorange;
+}
+
+.contact {
+  border: 1px solid white;
+  color: white;
+}
+
+.contact:hover {
+  background-color: white;
+  color: #3c0d0d;
+}
+
+.hero-image img {
+  max-width: 350px;
+}
+    </style>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/590/590836.png" alt="Coffee Logo">
+        <span>Coffee</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    
+    <div class="hero-text">
+      <p class="tagline">Best Coffee</p>
+      <h1>Make your day great with our special coffee!</h1>
+      <p class="description">Welcome to our coffee paradise where every bean tells a story and every cup sparks joy.</p>
+      <div class="buttons">
+        <a href="#" class="btn order">Order Now</a>
+        <a href="#" class="btn contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="../shoo.png" alt="Coffee Cup">
+    </div>
+  </section>
+</body>
+</html>
